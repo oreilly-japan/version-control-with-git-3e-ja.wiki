@@ -6,6 +6,33 @@
 
 ### 初版第1刷
 
+#### ■3章 3.3.4 ブランチとコミットの表示 P.68
+**誤**
+```
+$ git show-branch
+! [bugs/pr-1] Fix Problem Report 1 ❶
+* [dev] Improve the new development ❷
+! [main] Added Bob's fixes. ❸
+---
+* [dev] Improve the new development.
+* [dev^] Start some new development.
++ [bugs/pr-1] Fix Problem Report 1.
++*+ [main] Add Bob's fixes.
+```
+
+**正**
+```
+$ git show-branch
+! [bugs/pr-1] Fix Problem Report 1 ❶
+* [dev] Improve the new development ❷
+! [main] Added Bob's fixes. ❸
+---
+* [dev] Improve the new development.
+* [dev^] Start some new development.
++ [bugs/pr-1] Fix Problem Report 1.
++*+ [main] Added Bob's fixes.
+```
+
 #### ■11章 11.1.7 refspec P.268
 **誤**
 
